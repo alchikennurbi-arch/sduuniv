@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        display: flex;
+        flex-direction: column;
+      }
+      .second p {
+        color: white;
+        font-family: "Times New Roman", Times, serif;
+      }
+      .second p:hover {
+        color: orange;
+      }
+      .menuBtn {
+        display: none;
+      }
+      .mobileMenu {
+        display: none;
+      }
+      .mobileMenu {
+        display: none;
+        position: absolute;
+        top: 50px;
+        left: 20px;
+        background: rgb(19, 29, 63);
+        padding: 15px;
+        border-radius: 10px;
+      }
+      .line1 button {
+        color: wheat;
+      }
+      .line1 button:hover {
+        color: orange;
+      }
+
+      @media (max-width: 768px) {
+        body {
+          margin: 0;
+        }
+
+        .line1 img:first-child {
+          width: 100% !important;
+          height: auto !important;
+        }
+
+        .button {
+          display: none !important;
+        }
+
+        .menuBtn {
+          display: block !important;
+          z-index: 100;
+        }
+
+        .mobileMenu p {
+          color: white;
+          margin: 10px 0;
+        }
+        .mobileMenu p:hover {
+          color: orange;
+        }
+
+        .row {
+          flex-direction: column;
+        }
+
+        .row img {
+          width: 100% !important;
+          height: auto !important;
+        }
+
+        .photo {
+          flex-direction: column;
+        }
+
+        .photo img {
+          width: 100% !important;
+          height: auto !important;
+        }
+
+        .smi {
+          flex-direction: column;
+        }
+
+        .footer {
+          flex-direction: column;
+          gap: 30px !important;
+          height: auto !important;
+          padding: 30px !important;
+        }
+        .mobileMenu.active {
+          display: flex;
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="line1">
+        <img
+          style="width: 1530px; height: 750px; position: relative"
+          src="ChatGPT Image 2 февр. 2026 г., 23_16_37.png"
+        />
+        <img
+          id="menuBtn"
+          class="menuBtn"
+          style="
+            position: absolute;
+            top: 20px;
+            width: 35px;
+            height: 35px;
+            left: 20px;
+          "
+          src="Wedding at Lagoon Attitude Hotel.jpeg"
+        />
+        <div class="mobileMenu" id="mobileMenu">
+          <p>УНИВЕРСИТЕТ ></p>
+          <p>ПОСТУПАЮЩИЙ ></p>
+          <p>ФАКУЛЬТЕТЫ ></p>
+          <p>НАУКА ></p>
+          <p>СТУДЕНТАМ ></p>
+          <p>ДУПАРТАМЕНТ ></p>
+        </div>
+
+        <div
+          style="
+            display: flex;
+            position: absolute;
+            top: 100px;
+            padding-left: 50px;
+          "
+          class="button"
+        >
+          <button
+            style="
+              width: 470px;
+              height: 35px;
+              background-color: rgb(19, 29, 63);
+              color: white;
+              word-spacing: 30px;
+              border-radius: 30px;
+              border: none;
+            "
+          >
+            УНИВЕРСИТЕТ> ПОСТУПАЮЩИЙ> ФАКУЛЬТУТЫ>
+          </button>
+        </div>
+        <div
+          style="
+            display: flex;
+            position: absolute;
+            top: 100px;
+            left: 1000px;
+            padding-left: 30px;
+          "
+          class="button"
+        >
+          <button
+            style="
+              width: 470px;
+              height: 35px;
+              background-color: rgb(19, 29, 63);
+              color: white;
+              word-spacing: 30px;
+              border-radius: 30px;
+              border: none;
+            "
+          >
+            НАУКА> СТУДЕНТАМ> ДЕПАРТАМЕНТ>
+          </button>
+        </div>
+      </div>
+      <div style="padding-top: 40px; padding-left: 90px" class="line2">
+        <div
+          style="display: flex; flex-direction: column; gap: 30px"
+          class="col"
+        >
+          <button
+            style="
+              width: 390px;
+              height: 50px;
+              background-color: rgb(19, 29, 63);
+              border-radius: 7px;
+              color: white;
+              font-size: 30px;
+            "
+          >
+            НОВОСТИ И СОБЫТИЯ
+          </button>
+          <div style="display: flex; gap: 20px" class="row">
+            <div style="display: flex; flex-direction: column" class="box1">
+              <img
+                style="width: 430px; height: 330px; border-radius: 7px"
+                src="3peoples.jpeg"
+              />
+              <h4>
+                SDU University предлагает 306 лучшим<br />
+                абитуриентам гранты и скидки <br />на обучение сроком на 4 года
+              </h4>
+              <p
+                style="
+                  color: rgb(218, 152, 58);
+                  font-size: 15px;
+                  margin-top: -15px;
+                "
+              >
+                February 2, 2026
+              </p>
+            </div>
+            <div style="display: flex; flex-direction: column" class="box1">
+              <img
+                style="width: 430px; height: 330px; border-radius: 7px"
+                src="freedomperson.jpeg"
+              />
+              <h4>
+                SDU University предлагает 306 лучшим<br />
+                абитуриентам гранты и скидки <br />на обучение сроком на 4 года
+              </h4>
+              <p
+                style="
+                  color: rgb(218, 152, 58);
+                  font-size: 15px;
+                  margin-top: -15px;
+                "
+              >
+                February 2, 2026
+              </p>
+            </div>
+            <div style="display: flex; flex-direction: column" class="box1">
+              <img
+                style="width: 430px; height: 330px; border-radius: 7px"
+                src="atameken.png"
+              />
+              <h4>
+                SDU University предлагает 306 лучшим<br />
+                абитуриентам гранты и скидки <br />на обучение сроком на 4 года
+              </h4>
+              <p
+                style="
+                  color: rgb(218, 152, 58);
+                  font-size: 15px;
+                  margin-top: -15px;
+                "
+              >
+                February 2, 2026
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        style="
+          display: flex;
+          flex-direction: column;
+          padding-top: 70px;
+          padding-left: 90px;
+          gap: 20px;
+        "
+        class="line3"
+      >
+        <button
+          style="
+            width: 390px;
+            height: 50px;
+            background-color: rgb(19, 29, 63);
+            border-radius: 7px;
+            color: white;
+            font-size: 30px;
+          "
+        >
+          ПРЕДСТОЯЩИЕ СОБЫТИЯ
+        </button>
+        <div style="display: flex; gap: 15px" class="photo">
+          <img
+            style="width: 340px; height: 270px; border-radius: 7px"
+            src="visa-student.webp"
+          />
+          <img
+            style="width: 620px; height: 350px; border-radius: 7px"
+            src="teach-smart-kz.webp"
+          />
+          <img
+            style="width: 340px; height: 270px; border-radius: 7px"
+            src="visa-zhumys.webp"
+          />
+        </div>
+      </div>
+
+      <div
+        style="
+          display: flex;
+          flex-direction: column;
+          padding-top: 90px;
+          padding-left: 90px;
+          gap: 20px;
+        "
+        class="line4"
+      >
+        <button
+          style="
+            width: 200px;
+            height: 50px;
+            background-color: rgb(19, 29, 63);
+            border-radius: 7px;
+            color: white;
+            font-size: 30px;
+          "
+        >
+          СМИ О НАС
+        </button>
+        <div style="display: flex; gap: 20px" class="smi">
+          <div
+            style="
+              display: flex;
+              flex-direction: column;
+              width: 320px;
+              height: 410px;
+              background-color: rgb(230, 229, 229);
+              padding-top: 15px;
+              border-radius: 7px;
+              border-bottom: 6px solid rgb(19, 29, 63);
+            "
+            class="box2"
+          >
+            <img src="2.jpeg" />
+            <button
+              style="
+                width: 280px;
+                height: 120px;
+                background-color: rgb(218, 152, 58);
+                border: none;
+                border-radius: 7px;
+                color: white;
+                font-size: 15px;
+                text-align: start;
+                margin-top: 30px;
+                margin-left: 15px;
+              "
+            >
+              Қазақстан – халықаралық<br />
+              білім хабы
+            </button>
+          </div>
+          <div
+            style="
+              display: flex;
+              flex-direction: column;
+              width: 320px;
+              height: 410px;
+              background-color: rgb(230, 229, 229);
+              padding-top: 15px;
+              border-radius: 7px;
+              border-bottom: 6px solid rgb(19, 29, 63);
+            "
+            class="box2"
+          >
+            <img src="tengri.jpeg" />
+            <button
+              style="
+                width: 280px;
+                height: 170px;
+                background-color: rgb(218, 152, 58);
+                border: none;
+                border-radius: 7px;
+                color: white;
+                font-size: 15px;
+                text-align: start;
+                margin-top: 30px;
+                margin-left: 15px;
+                font-size: 20px;
+              "
+            >
+              SDU University стал первым <br />вузом в Центральной Азии,<br />
+              полностью<br />
+              аккредитованным по трём<br />
+              программам IB
+            </button>
+          </div>
+          <div
+            style="
+              display: flex;
+              flex-direction: column;
+              width: 320px;
+              height: 410px;
+              background-color: rgb(230, 229, 229);
+              padding-top: 15px;
+              border-radius: 7px;
+              border-bottom: 6px solid rgb(19, 29, 63);
+            "
+            class="box2"
+          >
+            <img
+              style="width: 250px; height: 170px; margin-left: 20px"
+              src="a.jpeg"
+            />
+            <button
+              style="
+                width: 280px;
+                height: 180px;
+                background-color: rgb(218, 152, 58);
+                border: none;
+                border-radius: 7px;
+                color: white;
+                font-size: 15px;
+                text-align: start;
+                margin-top: 30px;
+                margin-left: 15px;
+                font-size: 20px;
+              "
+            >
+              SDU University Орталық<br />
+              Азияда IB-дің үш <br />бағдарламасы бойынша <br />толық
+              аккредитация алған <br />алғашқы ЖОО атанды
+            </button>
+          </div>
+          <div
+            style="
+              display: flex;
+              flex-direction: column;
+              width: 320px;
+              height: 410px;
+              background-color: rgb(230, 229, 229);
+              padding-top: 15px;
+              border-radius: 7px;
+              border-bottom: 6px solid rgb(19, 29, 63);
+            "
+            class="box2"
+          >
+            <img src="qaz.jpeg" />
+            <button
+              style="
+                width: 280px;
+                height: 180px;
+                background-color: rgb(218, 152, 58);
+                border: none;
+                border-radius: 7px;
+                color: white;
+                font-size: 15px;
+                text-align: start;
+                margin-top: 30px;
+                margin-left: 15px;
+              "
+            >
+              SDU University стал первым<br />
+              вузом в Центральной Азии,<br />
+              полностью<br />
+              аккредитованным по трём <br />программам IB
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        style="
+          display: flex;
+          gap: 120px;
+          width: auto;
+          height: 370px;
+          background-color: #1f2356;
+          margin-top: 70px;
+          border-radius: 35px 35px 0px 0px;
+          padding-top: 40px;
+          padding-left: 120px;
+        "
+        class="footer"
+      >
+        <div
+          style="display: flex; flex-direction: column; color: white"
+          class="first"
+        >
+          <img style="width: 200px; height: 180px" src="sdu.jpeg" />
+          <p>
+            @ 2023 Все права защищены <br />Алматинская область, район Карасай
+            <br />040900, город Каскелен, ул. Абылай хана 1/1
+          </p>
+        </div>
+        <div
+          style="
+            display: flex;
+            flex-direction: column;
+            color: white;
+            line-height: 0.5;
+          "
+          class="second"
+        >
+          <p>КАРТА САЙТА</p>
+          <p>РАБОТА В SDU</p>
+          <p>ОНЛАЙН ОПЛАТА</p>
+          <p>ПРИЕМНАЯ КОМИССИЯ</p>
+          <p>ФАКУЛЬТЕТЫ</p>
+          <p>ПРАВИЛА БЕЗОПАСНОСТИ</p>
+        </div>
+        <div
+          style="display: flex; flex-direction: column; color: white"
+          class="third"
+        >
+          <p>ПОДПИСЫВАЙТЕСЬ</p>
+          <img src="icon.jpeg" />
+          <p>+7(727)3079565</p>
+          <p>info@sdu.kz</p>
+        </div>
+      </div>
+    </div>
+    <script>
+      const menuBtn = document.querySelector(".menuBtn");
+      const mobileMenu = document.querySelector(".mobileMenu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
